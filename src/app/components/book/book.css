@@ -1,0 +1,223 @@
+#yearbook { display: flex; margin:2rem;  transform: }
+
+.book-case{
+    background-color: saddlebrown;
+    width: 52rem;
+    height: 31rem;
+    border-radius: 0.2%;
+    place-self: center;
+    
+}
+
+.wrapper { display: grid; margin: 1rem 1.9rem; grid-template-columns: repeat(2, 10rem); grid-template-rows: repeat(3, 9rem);}
+        
+.centered{ margin:5rem; }
+
+
+        .container{
+            text-align: center;
+            height:8.5rem;
+            place-items: center;
+            margin-top: 1.5rem;
+            
+        }
+
+        .container p{
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+.card{
+    
+    /*margin: 0.5rem 0.3rem 0rem 2.9rem;*/
+    background-color: darkcyan;
+    border-radius: 1px;
+    border-width: 4px;
+    border-style: solid;
+    border-color: #e9e3cf;
+    width: 5.5rem;              
+    height: 5.8rem;        
+    align-items: center;        
+}
+
+.card img {
+    height: 100%;
+    width: 100%;        
+}
+        
+
+ 
+
+ 
+.left-page {
+    position: relative;
+
+    width: 24rem;
+    height: 30rem;
+
+    background:
+        /* Sombra próxima à lombada */
+        linear-gradient(
+            to left,
+            rgba(120, 100, 65, 0.18) 0%,
+            rgba(120, 100, 65, 0.06) 4%,
+            transparent 18%
+        ),
+
+        /* Iluminação da superfície */
+        linear-gradient(
+            to bottom,
+            #fffef0 0%,
+            #fffde7 75%,
+            #f3eedb 100%
+        );
+
+    border-radius: 5px 2px 2px 5px;
+
+    box-shadow:
+        -2px 0.5px 0 #e9e3cf,
+        -3px 1px 0 #f8f4e6,
+        -4px 1.5px 0 #e9e3cf,
+        -5px 2px 0 #f8f4e6,
+        -6px 2.5px 0 #e9e3cf,
+        -7px 3px 0 #f8f4e6,
+        -8px 3.5px 0 #e9e3cf,
+        -9px 4px 0 #f8f4e6,
+        -10px 4.5px 0 #e9e3cf,
+        -11px 5px 0 #f8f4e6,
+        -12px 5.5px 0 #e9e3cf,
+        -13px 6px 0 #f8f4e6,
+        -14px 6.5px 0 #e9e3cf,
+        -15px 7px 0 #f8f4e6,
+        -16px 7.5px 0 #e9e3cf,
+        -17px 8px 0 #f8f4e6,
+        -18px 8.5px 0 #e9e3cf,
+        -19px 9px 0 #f8f4e6,
+        -20px 9.5px 0 #e9e3cf,
+        -22px 11px 8px rgba(0, 0, 0, 0.15);
+}
+
+.left-page::before {
+    content: "";
+
+    position: absolute;
+
+    top: 2px;
+    left: 5px;
+
+    width: 100%;
+    height: 100%;
+
+    background: #eee9d5;
+
+    z-index: -1;
+}
+
+.left-page::after {
+    content: "";
+
+    position: absolute;
+
+    top: 4px;
+    left: -9px;
+
+    width: 100%;
+    height: 100%;
+
+    background: #e5dfc9;
+
+    z-index: -2;
+}
+
+
+.right-page {
+    position: relative;
+
+    width: 24rem;
+    height: 30rem;
+
+    background:
+        /* Sombra próxima à lombada */
+        linear-gradient(
+            to right,
+            rgba(120, 100, 65, 0.18) 0%,
+            rgba(120, 100, 65, 0.06) 4%,
+            transparent 18%
+        ),
+
+        /* Iluminação da superfície */
+        linear-gradient(
+            to bottom,
+            #fffef0 0%,
+            #fffde7 75%,
+            #f3eedb 100%
+        );
+
+    border-radius: 2px 5px 5px 2px;
+
+    box-shadow:
+        2px 0.5px 0 #e9e3cf,
+        3px 1px 0 #f8f4e6,
+        4px 1.5px 0 #e9e3cf,
+        5px 2px 0 #f8f4e6,
+        6px 2.5px 0 #e9e3cf,
+        7px 3px 0 #f8f4e6,
+        8px 3.5px 0 #e9e3cf,
+        9px 4px 0 #f8f4e6,
+        10px 4.5px 0 #e9e3cf,
+        11px 5px 0 #f8f4e6,
+        12px 5.5px 0 #e9e3cf,
+        13px 6px 0 #f8f4e6,
+        14px 6.5px 0 #e9e3cf,
+        15px 7px 0 #f8f4e6,
+        16px 7.5px 0 #e9e3cf,
+        17px 8px 0 #f8f4e6,
+        18px 8.5px 0 #e9e3cf,
+        19px 9px 0 #f8f4e6,
+        20px 9.5px 0 #e9e3cf,
+        22px 11px 8px rgba(0, 0, 0, 0.15);
+}
+
+.right-page::before {
+    content: "";
+
+    position: absolute;
+
+    top: 2px;
+    right: 5px;
+
+    width: 100%;
+    height: 100%;
+
+    background: #eee9d5;
+
+    z-index: -1;
+}
+
+.right-page::after {
+    content: "";
+
+    position: absolute;
+
+    top: 4px;
+    right: -9px;
+
+    width: 100%;
+    height: 100%;
+
+    background: #e5dfc9;
+
+    z-index: -2;
+}
+
+
+        .divider{
+            height: 29.9rem;
+            width: 7px;
+            background-color: #e5dfc9;
+
+        }
+
+        
+

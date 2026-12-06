@@ -1,0 +1,29 @@
+.wrapper{
+    display: flex;
+    place-items: center;
+    place-content: center;
+    padding: 2% 0 0 0 ;
+    color: #e4d8b8;
+    letter-spacing: 2px;
+    font-variant-numeric: tabular-nums;
+    text-shadow: 1px 2px 2px #000;
+    gap:2rem;
+    
+}
+
+/* this is a generated button which has its own css*/
+.directional {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.directional svg {
+    width: 2.5rem;
+    display: block;
+}
+
+.directional:active .key-surface {
+    transform: translateY(5px);
+}

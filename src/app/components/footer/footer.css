@@ -1,0 +1,42 @@
+footer p { text-align: center; margin-top:4rem; color:#ffcc00; }
+footer a { font-style: none; text-decoration: none; color:#ffdb58; }
+footer {
+    text-align: center;
+    color: #c9bfaa;
+    font-size: 0.9rem;
+    padding: 2rem 0 0 0 ;
+}
+
+footer p {
+    margin: 0;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 1.2rem 0;
+}
+
+.social-links a {
+    display: flex;
+    color: #c9bfaa;
+    opacity: 0.65;
+    transition: opacity 0.2s ease;
+}
+
+.social-links svg {
+    width: 26px;
+    height: 26px;
+}
+
+.social-links a:hover {
+    opacity: 1;
+}
+
+.credits {
+    font-size: 0.75rem;
+    color: #80786a;
+    letter-spacing: 0.5px;
+}

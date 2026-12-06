@@ -1,0 +1,48 @@
+<div class="wrapper">
+    <button class="directional" 
+    aria-label="Previous page"
+    (click)="previous.emit()"
+    [disabled]="currentPage() === 0"
+    >
+        <svg viewBox="0 0 48 48">
+            <rect x="2" y="6" width="44" height="40"
+              rx="6" fill="#555"/>
+            <g class="key-surface">
+            <rect x="2" y="2" width="44" height="38"
+                  rx="6" fill="#dad7cd" stroke="#aaa79e"/>
+            <path d="M34 21 H14 L22 13 M14 21 L22 29"
+                  stroke="#373737"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  fill="none"/>
+            </g>
+        </svg>
+    </button>
+
+    <p>{{ totalPages() === 0 ? 0 : currentPage() + 1 }} / 5</p>
+
+    <button class="directional" 
+    aria-label="Previous page"
+    (click)="next.emit()"
+    [disabled]="currentPage() >= totalPages() - 1"
+    >
+        <svg viewBox="0 0 48 48">
+            <rect x="2" y="6" width="44" height="40"
+              rx="6" fill="#555"/>
+            <g class="key-surface">
+            <rect x="2" y="2" width="44" height="38"
+                  rx="6" fill="#dad7cd" stroke="#aaa79e"/>
+            <path d="M14 21 H34 L26 13 M34 21 L26 29"
+                  stroke="#373737"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  fill="none"/>
+            </g>
+        </svg>
+    </button>
+
+
+
+</div>

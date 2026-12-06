@@ -1,0 +1,51 @@
+<body>
+    <!-- THE BOOKCASE AS THE NAME SUGGEST -->
+    <div class="book-case">
+        <!-- THE YEARBOOK ITSELF, WHICH ARE OVER THE BOOKCASE -->
+        <div id="yearbook">
+            <!-- OUR FIRST OBJECT WHICH IS THE LEFT PAGE, THE CONTENT THAT SHOULD SUSTAIN AS A PART OF THE YEARBOOK -->
+            <div class="left-page">
+                <!-- AN WRAPPER IS NECESSARY, AS EVERYTHING THAT COMES AFTER IT MUST BE 'GLUED' TOGETHER, BECAUSE THE WHOLE PAGE IN ONE OBJECT-->
+                <div class="wrapper">
+                    <!-- OUR FOR DECLARATION TO HELP US TO LOAD THE IMAGES FROM THE API FOR EACH PIECE (6 AT TOTAL) -->
+                    @for (character of getLeftPage(); track character.id){
+                    <!-- THE CONTAINER IS WHAT KEEPS THE PHOTOGRAPHY AND THE DESCRIPTION HOLDING TOGETHER -->
+                    <div class="container">
+                        <!-- WE ONLY NEED ONE, AS OUR FOR DECLARATION SETS US UP-->
+                        <div class="card">
+                            <img [src]="imageBaseUrl + character.imageUrl"
+                            [alt]="character.name">
+                        </div>
+                            <p>{{ character.name}}</p>
+                    </div>
+                }
+                </div>                          
+            </div>
+
+
+            <!--mid section of the book-->
+            <div class="divider"></div>
+            <!--end mid section of the book-->
+
+            <!-- WE REPEAT THE SAME THING TO THE RIGHT PAGE, AS IT MUST RELY ON THE PREVIOUS PAGE WE'VE DONE -->
+            <div class="right-page">
+                <div class="wrapper">
+                    @for (character of getRightPage(); track character.id){
+                <!-- SAME THING HERE, THE CONTAINER IS A FIX OBJECT WHICH SUSTAIN THE CONTENT INSIDE OF IT -->
+                   <div class="container">
+                        <div class="card">
+                            <img [src]="imageBaseUrl + character.imageUrl"
+                            [alt]="character.name">
+                        </div>
+                            <p>{{ character.name}}</p>
+                    </div>
+                }
+                </div>                        
+            </div>
+        </div>
+    </div>
+    <app-book-navigation     [currentPage]="currentPage"
+    [totalPages]="totalPages"
+    (next)="nextPage()"
+    (previous)="previousPage()"></app-book-navigation>
+</body>
